@@ -1,0 +1,8 @@
+numpy>=1.26,<3
+scipy>=1.13,<2
+pybind11>=2.13,<4
+setuptools>=69
+pytest>=8
+matplotlib>=3.8
+plotly>=5.22
+torch==2.6.0
